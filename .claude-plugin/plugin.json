@@ -1,0 +1,23 @@
+{
+  "name": "longstories",
+  "displayName": "LongStories",
+  "description": "Create long AI videos up to 15 minutes within your account limits. Continue series with consistent characters. Edit scripts, Cards and Shots, and export.",
+  "author": {
+    "name": "LongStories, Inc",
+    "email": "support@longstories.ai",
+    "url": "https://longstories.ai"
+  },
+  "homepage": "https://longstories.ai",
+  "repository": "https://github.com/LongStories/claude-plugin",
+  "keywords": ["video", "long videos", "series", "consistent characters", "editing", "storytelling"],
+  "documentationUrl": "https://longstories.ai/help",
+  "supportUrl": "https://longstories.ai/help",
+  "privacyPolicyUrl": "https://longstories.ai/legal/privacy.html",
+  "termsOfServiceUrl": "https://longstories.ai/legal/terms",
+  "mcpServers": {
+    "longstories": {
+      "type": "http",
+      "url": "https://longstories.ai/api/mcp"
+    }
+  }
+}

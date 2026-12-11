@@ -1,0 +1,16 @@
+{
+  "name": "longstories",
+  "description": "The LongStories plugin for Claude: make and edit long AI videos in your LongStories account.",
+  "owner": {
+    "name": "LongStories, Inc",
+    "email": "support@longstories.ai",
+    "url": "https://longstories.ai"
+  },
+  "plugins": [
+    {
+      "name": "longstories",
+      "source": "./",
+      "description": "Create long AI videos up to 15 minutes within your account limits. Continue series with consistent characters. Edit scripts, Cards and Shots, and export."
+    }
+  ]
+}
